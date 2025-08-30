@@ -1,0 +1,9 @@
+/ArduinoRTOS_Sketch/ArduinoCore/Debug
+/ArduinoRTOS_Sketch/ArduinoCore/Release
+/ArduinoRTOS_Sketch/Basic_RTOS_Example/Debug
+/ArduinoRTOS_Sketch/Basic_RTOS_Example/Release
+/.vs
+
+.vs/ArduinoRTOS_Sketch/v14/.atsuo
+/FreeRTOS_Project/FreeRTOS_Example/Debug
+/FreeRTOS_Project/ArduinoCore/Release/src
